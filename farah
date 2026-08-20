@@ -1,6 +1,7 @@
 print("hazem+farah")
-name =input('enter your name")
-if name == "hazem"
+name =input("enter your name")
+if name == "hazem":
     print("my name is",name)
 else :
     print("any thing")
+ print("hazeM")
